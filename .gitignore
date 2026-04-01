@@ -1,0 +1,15 @@
+# Môi trường ảo
+venv/
+.env
+
+# File dữ liệu do máy tạo ra
+model/*.index
+model/*.names
+
+# Ảnh tạm hoặc cache
+__pycache__/
+*.pyc
+
+# File hệ thống
+.DS_Store
+Thumbs.db
